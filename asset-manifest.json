@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/keystone/static/css/main.900fa8cf.css",
+    "main.js": "/keystone/static/js/main.13e35d99.js",
+    "index.html": "/keystone/index.html",
+    "main.900fa8cf.css.map": "/keystone/static/css/main.900fa8cf.css.map",
+    "main.13e35d99.js.map": "/keystone/static/js/main.13e35d99.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.900fa8cf.css",
+    "static/js/main.13e35d99.js"
+  ]
+}
